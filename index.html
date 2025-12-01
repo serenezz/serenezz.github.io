@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Zihan Zan — Academic Homepage</title>
+
+<!-- Chinese (Ma Shan Zheng), English serif/sans -->
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== GLOBAL ===== */
+body {
+  background: #ffffff;
+  color: #2c3e50;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.85;
+  max-width: 1250px;
+  margin: auto;
+  padding: 60px 32px;
+}
+
+/* ===== COLORS ===== */
+:root {
+  --z-green: #4F6F62;
+  --z-purple: #6C5A82;
+  --z-lightpurple: #E9E5EF;
+}
+
+/* ===== NAME AREA ===== */
+.name-block {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.zh-surname {
+  font-family: 'Ma Shan Zheng', cursive;
+  font-size: 46px;
+  color: var(--z-purple);
+  margin: 0;
+  vertical-align: middle;
+}
+
+.name-separator {
+  font-size: 30px;
+  color: var(--z-purple);
+  margin: 0 12px;
+  vertical-align: middle;
+}
+
+.en-name {
+  font-family: 'Merriweather', serif;
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+  vertical-align: middle;
+  color: #2c3e50;
+}
+
+/* ===== CONTACT LINKS ===== */
+a {
+  color: var(--z-green);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(79,111,98,0.35);
+  padding-bottom: 2px;
+  transition: 0.3s ease;
+}
+a:hover {
+  color: var(--z-purple);
+  border-bottom-color: var(--z-purple);
+}
+
+.contact {
+  text-align: center;
+  margin-bottom: 55px;
+  font-size: 16px;
+}
+
+/* ===== MAIN LAYOUT: PHOTO + TEXT ===== */
+.top-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+/* ===== CIRCULAR PORTRAIT ===== */
+.profile-img {
+  width: 330px;
+  height: 330px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  margin-top: 10px;
+}
+
+/* ===== WIDER INTRO TEXT ===== */
+.top-text {
+  flex: 1;
+  max-width: 780px;
+  min-width: 320px;
+  line-height: 1.78;
+}
+
+/* ===== SECTION HEADERS ===== */
+h2 {
+  font-family: 'Merriweather', serif;
+  font-size: 26px;
+  margin-top: 70px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid rgba(108,90,130,0.28);
+  color: #2c3e50;
+}
+
+/* ===== TEXT BLOCK ===== */
+.section-block {
+  font-size: 17px;
+  margin-bottom: 24px;
+}
+
+/* ===== PUBLICATION STYLE ===== */
+.item {
+  padding-left: 18px;
+  border-left: 2px solid transparent;
+  margin-bottom: 20px;
+  transition: 0.3s ease;
+  font-size: 16px;
+}
+.item:hover {
+  border-left: 2px solid var(--z-purple);
+  background: var(--z-lightpurple);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  body {
+    max-width: 94%;
+    padding: 40px 20px;
+  }
+
+  .top-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+  }
+
+  .profile-img {
+    width: 260px;
+    height: 260px;
+  }
+
+  .top-text {
+    max-width: 100%;
+  }
+}
+
+</style>
+</head>
+
+
+
+<body>
+
+<!-- ===== NAME BLOCK ===== -->
+<div class="name-block">
+  <span class="en-name">Zihan Zan</span>
+  <!-- <span class="name-separator">·</span>
+  <span class="zh-surname">昝子涵</span> -->
+</div>
+
+<!-- ===== CONTACT LINKS ===== -->
+<p class="contact">
+  <a href="mailto:zihanz.zan@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="data/ZihanZan_CV.pdf">CV</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/serenezz">Github</a>
+</p>
+
+
+
+<!-- ===== INTRO SECTION ===== -->
+<div class="top-container">
+
+  <img src="img/profile.jpg" class="profile-img" alt="profile">
+
+  <div class="top-text">
+
+    <div class="section-block">
+      I work on <b>reinforcement learning</b>, focusing on how agents can learn
+      efficiently and act reliably in dynamic physical environments. RL is powerful
+      but fundamentally limited by trial-and-error. I study how <b>foundation models</b>
+      (VLMs, LLMs, and multimodal agents) can provide structural priors that guide
+      perception, exploration, and reasoning beyond raw interaction data.
+    </div>
+
+    <div class="section-block">
+      I also draw inspiration from <b>human cognition</b> and <b>human–AI interaction</b>:
+      how humans filter information, assign relevance, and form structured task
+      representations. This connects to <b>responsible and transparent AI</b>, developing
+      agents whose behavior is more predictable, interpretable, and aligned with
+      human expectations.
+    </div>
+
+  </div>
+
+</div>
+
+
+
+<!-- ===== RESEARCH INTERESTS ===== -->
+<h2>Research Interests</h2>
+<div class="section-block">
+  Reinforcement Learning · Foundation Models for Control · Vision/Language/Embodied RL · Human–AI Interaction · Responsible & Transparent AI
+</div>
+
+
+
+<!-- ===== PUBLICATIONS ===== -->
+<h2>Selected Publications</h2>
+
+<div class="item">
+  <strong>Explainable Autonomous Surface Vessel Navigation</strong><br>
+  Daniel O. Odun*, Fahima Hasan Athina*, <strong>Zihan Zan</strong>*, Rahul Dubey<br>
+  <i>OCEANS Conference (IEEE-OES/MTS)</i><br>
+  Under review &nbsp;·&nbsp; *equal contribution
+</div>
+
+<div class="item">
+  <strong>Leveraging Large Language Models for Teacher Feedback Analysis in CS PD</strong><br>
+  <strong>Zihan Zan</strong>, Md Asif Tanvir, Razib Iqbal<br>
+  <i>International Journal of Computer Science Education in Schools</i>, 2025<br>
+  Under review
+</div>
+
+<div class="item">
+  <strong>Six Weeks with ROSE: Teacher Perspectives on Computer Science Professional Development</strong><br>
+  <strong>Zihan Zan</strong>, Razib Iqbal, Ajay Katangur, Siming Liu, Diana Piccolo<br>
+  <i>IEEE Frontiers in Education Conference (FIE)</i>, 2024
+</div>
+
+
+
+<!-- ===== EDUCATION ===== -->
+<h2>Education</h2>
+
+<div class="section-block">
+  <strong>Missouri State University</strong><br>
+  <div style="margin-left: 4px;">
+    M.S. Computer Science, 2023–2025<br>
+    GPA: 4.0/4.0 &nbsp;·&nbsp; Graduate Research Assistant, MuSyC Lab
+  </div>
+
+  <br>
+
+  <strong>Savannah College of Art and Design (SCAD)</strong><br>
+  <div style="margin-left: 4px;">
+    BFA Interior Design, 2017–2021<br>
+    GPA: 3.96/4.0 &nbsp;·&nbsp; <i>Summa Cum Laude</i>
+  </div>
+</div>
+
+<p style="text-align:right; font-size:12px; color:#aaa; margin-top:80px;">
+  Website style inspired by Jon Barron.
+</p>
+
+</body>
+</html>
